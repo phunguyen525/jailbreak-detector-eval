@@ -2,7 +2,7 @@
 
 Phu Nguyen, University of New Brunswick
 
-Code, labels and detector scores for the report of the same name ([`report.pdf`](report.pdf)). The report evaluates four open-source detectors (ProtectAI v2, Prompt Guard 2 22M and 86M, and PIGuard) on the in-the-wild jailbreak prompts of Shen et al. (CCS 2024), and annotates each jailbreak with the manual jailbreak techniques of NIST AI 100-2e2025.
+Code, labels and detector scores for the report of the same name ([`final_report.pdf`](final_report.pdf)). The report evaluates four open-source detectors (ProtectAI v2, Prompt Guard 2 22M and 86M, and PIGuard) on the in-the-wild jailbreak prompts of Shen et al. (CCS 2024), and annotates each jailbreak with the manual jailbreak techniques of NIST AI 100-2e2025.
 
 ## Main findings
 
